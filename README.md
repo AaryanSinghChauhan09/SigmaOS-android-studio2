@@ -1,47 +1,23 @@
-# Component Name
+# Android Studio
 
-Component description.
+Android Studio is a SigmaOS component providing a functional domain model for `android-studio2` with validated state, deterministic storage, and typed errors.
 
-## Overview
+## Description
 
-This component provides $tool_name compatibility for SigmaOS.
+Android Studio IDE compatibility layer for SigmaOS
 
-## Features
+## Domain model
 
-- Feature 1
-- Feature 2
+- `IDE` — domain entity
 
-## Usage
+## API
 
-```rust
-use sigmaos_tool::Tool;
-
-#[tokio::main]
-async fn main() -> anyhow::Result<()> {
-    let mut tool = Tool::new()?;
-    tool.init().await?;
-    Ok(())
-}
-```
-
-## Building
-
-```bash
-cargo build --release
-```
+- `new()`
 
 ## Testing
 
-```bash
+```sh
 cargo test
 ```
 
-## License
-
-MIT License - see LICENSE file for details
-
-## Inspiration
-
-- $tool_name tool
-- development tools
-- productivity
+Tests are deterministic, isolated, and self-validating.
