@@ -3,7 +3,7 @@ name = "SigmaOS-android-studio2"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "android-studio2 component"
+description = "Android Studio IDE compatibility layer for SigmaOS"
 upstream = []
 
 [contract]
