@@ -90,6 +90,10 @@ impl ConsoleManager {
         self.lines.len()
     }
 
+    pub fn is_empty(&self) -> bool {
+        self.len() == 0
+    }
+
     pub fn error_count(&self) -> u64 {
         self.error_count
     }

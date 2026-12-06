@@ -101,6 +101,10 @@ impl ProjectManager {
         self.projects.len()
     }
 
+    pub fn is_empty(&self) -> bool {
+        self.len() == 0
+    }
+
     fn active_project_mut(&mut self) -> Result<&mut Project> {
         let i = self
             .active

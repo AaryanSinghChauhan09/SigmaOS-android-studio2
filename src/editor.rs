@@ -13,21 +13,6 @@ pub struct Buffer {
     pub dirty: bool,
 }
 
-impl Buffer {
-    fn load(path: PathBuf) -> Result<Self> {
-        let content = if path.exists() {
-            std::fs::read_to_string(&path)?
-        } else {
-            String::new()
-        };
-        Ok(Self {
-            path,
-            content,
-            dirty: false,
-        })
-    }
-}
-
 /// Manages open editor buffers.
 pub struct EditorManager {
     buffers: HashMap<PathBuf, Buffer>,
