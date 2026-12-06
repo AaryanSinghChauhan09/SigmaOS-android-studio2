@@ -5,19 +5,19 @@
 
 #![forbid(unsafe_code)]
 
-pub mod editor;
-pub mod debugger;
-pub mod console;
-pub mod project;
-pub mod plugin;
 pub mod config;
+pub mod console;
+pub mod debugger;
+pub mod editor;
+pub mod plugin;
+pub mod project;
 
+pub use config::*;
+pub use console::*;
+pub use debugger::*;
 pub use editor::*;
-puse debugger::*;
-puse console::*;
-puse project::*;
-puse plugin::*;
-puse config::*;
+pub use plugin::*;
+pub use project::*;
 
 /// IDE compatibility layer
 pub struct IDE {

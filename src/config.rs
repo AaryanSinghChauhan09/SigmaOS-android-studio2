@@ -6,14 +6,14 @@ use std::path::Path;
 
 /// Application configuration
 #[derive(Debug, Clone, Serialize, Deserialize)]
-pub struct Android_StudioConfig {
+pub struct IDEConfig {
     pub config_dir: String,
     pub data_dir: String,
     pub cache_dir: String,
     pub log_dir: String,
 }
 
-impl Default for Android_StudioConfig {
+impl Default for IDEConfig {
     fn default() -> Self {
         Self {
             config_dir: "/etc/sigmaos".to_string(),
@@ -24,7 +24,7 @@ impl Default for Android_StudioConfig {
     }
 }
 
-impl Android_StudioConfig {
+impl IDEConfig {
     /// Load default configuration
     pub fn load_default() -> Result<Self> {
         Ok(Self::default())
@@ -34,7 +34,7 @@ impl Android_StudioConfig {
     pub fn load_from_file(path: &str) -> Result<Self> {
         if Path::new(path).exists() {
             let content = std::fs::read_to_string(path)?;
-            let config: Android_StudioConfig = serde_json::from_str(&content)?;
+            let config: IDEConfig = serde_json::from_str(&content)?;
             Ok(config)
         } else {
             Ok(Self::default())
