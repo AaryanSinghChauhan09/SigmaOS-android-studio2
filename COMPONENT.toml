@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-android-studio2"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "Android Studio IDE compatibility layer for SigmaOS"
 upstream = []
