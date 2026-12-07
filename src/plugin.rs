@@ -3,7 +3,7 @@
 use crate::config::IDEConfig;
 use anyhow::Result;
 use serde::{Deserialize, Serialize};
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 
 /// Metadata for a discovered plugin.
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
@@ -104,7 +104,7 @@ mod tests {
     use super::*;
 
     fn mgr_with(dir: PathBuf) -> PluginManager {
-        let mut m = PluginManager::new(IDEConfig {
+        let m = PluginManager::new(IDEConfig {
             config_dir: "/tmp".into(),
             data_dir: dir.display().to_string(),
             cache_dir: "/tmp".into(),
@@ -114,7 +114,7 @@ mod tests {
         m
     }
 
-    fn write_plugin(dir: &PathBuf, id: &str) {
+    fn write_plugin(dir: &Path, id: &str) {
         std::fs::create_dir_all(dir.join("plugins")).unwrap();
         let p = PluginInfo {
             id: id.into(),
