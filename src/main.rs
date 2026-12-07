@@ -166,8 +166,10 @@ fn main() -> ExitCode {
             }
             ("plugins", _) => {
                 if let Some(d) = flag_val(rest, "--dir") {
-                    let mut cfg = IDEConfig::default();
-                    cfg.data_dir = d.clone();
+                    let cfg = IDEConfig {
+                        data_dir: d.clone(),
+                        ..Default::default()
+                    };
                     let mut pm = android_studio2::PluginManager::new(cfg)?;
                     pm.rescan()?;
                     for p in pm.enabled() {
