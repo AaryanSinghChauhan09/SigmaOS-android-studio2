@@ -98,7 +98,10 @@ fn main() -> ExitCode {
                                 kind,
                             })?;
                         }
-                        let p = pm.active().unwrap();
+                        let Some(p) = pm.active() else {
+                            eprintln!("open failed: no active project");
+                            return Ok(ExitCode::FAILURE);
+                        };
                         println!(
                             "open {} root={} targets={}",
                             p.name,
