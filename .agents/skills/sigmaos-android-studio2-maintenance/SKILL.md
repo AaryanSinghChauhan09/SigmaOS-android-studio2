@@ -1,6 +1,6 @@
 ---
 name: sigmaos-android-studio2-maintenance
-description: Maintain SigmaOS-android-studio2 (system): Android Studio IDE compatibility layer for SigmaOS
+description: "Maintain SigmaOS-android-studio2 (system): Android Studio IDE compatibility layer for SigmaOS"
 ---
 
 # SigmaOS-android-studio2 Maintenance & Parity Skill
