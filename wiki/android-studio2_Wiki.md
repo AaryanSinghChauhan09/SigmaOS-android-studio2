@@ -6,7 +6,7 @@ Android Studio IDE compatibility layer for SigmaOS
 
 SigmaOS-android-studio2 is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-android-studio2`
 
 **Depends on:** (none)
 
